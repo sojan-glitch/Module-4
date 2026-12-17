@@ -26,7 +26,7 @@ obj.mech(r)
 ```
 
 ## Output
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/3114d16d-b4f9-4af0-b488-a86cd0da5cff" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/3114d16d-b4f9-4af0-b488-a86cd0da5cff" />
 
 
 ## Result
