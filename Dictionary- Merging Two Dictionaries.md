@@ -24,7 +24,7 @@ print("Merged Dictionary:", result)
 ```
 
 ## Output
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/e113c1e6-520e-4d0a-abda-b813e2ef343e" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/e113c1e6-520e-4d0a-abda-b813e2ef343e" />
 
 
 ## Result
